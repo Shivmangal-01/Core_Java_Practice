@@ -1,0 +1,12 @@
+package String;
+class A{
+
+}
+public class StringDemo {
+    public static void main(String[] args) {
+        String s1="Java"; //String literal
+        String s2=new String("Hello");
+        System.out.println(s1);
+        System.out.println(s2);
+    }
+}
