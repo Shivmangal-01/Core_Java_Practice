@@ -1,4 +1,4 @@
-package Programas;
+package Programs;
 import java.util.Scanner;
 public class FibonacciSeries {
     public static void main(String[] args) {

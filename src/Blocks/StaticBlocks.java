@@ -12,4 +12,7 @@ public class StaticBlocks {
         System.out.println("College name : "+collegeName);
 
     }
+    static{
+        System.out.println("Another Static block...");
+    }
 }

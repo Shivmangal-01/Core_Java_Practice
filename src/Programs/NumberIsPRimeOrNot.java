@@ -1,4 +1,4 @@
-package Programas;
+package Programs;
 import java.util.Scanner;
 public class NumberIsPRimeOrNot {
     public static void main(String[] args) {

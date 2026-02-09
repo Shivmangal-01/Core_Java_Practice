@@ -1,4 +1,4 @@
-package Programas;
+package Programs;
 
 public class HighestSumPair {
     public static void main(String[] args) {

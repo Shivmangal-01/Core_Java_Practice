@@ -10,6 +10,9 @@ public class InstanceBlockDemo {
     {
         System.out.println("Instance block -2");
     }
+    static {
+        System.out.println("Static block");
+    }
 
     public static void main(String[] args) {
         InstanceBlockDemo obj=new InstanceBlockDemo();

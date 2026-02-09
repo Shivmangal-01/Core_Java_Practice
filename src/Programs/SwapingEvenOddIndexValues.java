@@ -1,4 +1,4 @@
-package Programas;
+package Programs;
 
 public class SwapingEvenOddIndexValues {
     public static void main(String[] args) {
